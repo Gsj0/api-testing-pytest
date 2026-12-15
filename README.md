@@ -73,5 +73,7 @@ pytest -k "auth or cart"
 
 ## Links
 
+- X post: https://x.com/usifZcs/status/2132809191878451234
+- Write-up: https://dev.to/usifz/the-money-did-not-add-up-what-a-pytest-contract-suite-caught-on-a-practice-api-1knm
 - Repository: https://github.com/Gsj0/api-testing-pytest
-- Tags: #QA #API #Python #Pytest #JSONSchema
+- Tags: #QA #API #Pytest #Python
