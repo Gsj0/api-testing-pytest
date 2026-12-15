@@ -74,6 +74,4 @@ pytest -k "auth or cart"
 ## Links
 
 - Repository: https://github.com/Gsj0/api-testing-pytest
-- More writing: https://dev.to/usifz
-- X: https://x.com/usifZcs
 - Tags: #QA #API #Python #Pytest #JSONSchema
