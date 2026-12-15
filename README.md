@@ -2,7 +2,7 @@
 
 A pytest suite that tests a public REST API the way a tester would defend it in a release meeting: not "did it return 200" but "does the payload still match the contract, does the money add up, and do the negative cases fail for the right reason".
 
-The target is [DummyJSON](https://dummyjson.com), a free practice API with products, carts and token auth. It is live, so the suite tests the API as it behaves today rather than a fixture that can never disagree with me.
+The target is [DummyJSON](https://dummyjson.com), a free practice API with products, carts and token auth. It is a public practice-data API rather than the official sandbox of a product, and it is used here because it needs no credentials and returns realistic commerce data. It is live, so the suite tests the API as it behaves today rather than a fixture that can never disagree with me.
 
 **Last local run: 31 passed, 1 xfailed, 6.84s** on 14 December 2026, Python 3.10, pytest 9.2.0, jsonschema 4.26.0.
 
@@ -70,3 +70,10 @@ pytest -k "auth or cart"
 - Public demo API, no real user data, and no write path that persists: cart creation and deletion are simulated by the service.
 - One environment at a time; there is no fixture that spins up a local copy.
 - No load, security or UI testing here. Those are separate projects in this portfolio.
+
+## Links
+
+- Repository: https://github.com/Gsj0/api-testing-pytest
+- More writing: https://dev.to/usifz
+- X: https://x.com/usifZcs
+- Tags: #QA #API #Python #Pytest #JSONSchema
